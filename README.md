@@ -1,33 +1,28 @@
 # Hi, I'm Alessandro Paparo 🛡️⚙️
 
-**M.Sc. Safety Engineer | Technical Operations & Cybersecurity Specialist | Game Systems Designer**
+**Safety Engineering graduate (LM-26) | Technical Operations | Cybersecurity labs | Game systems design**
 
-I am a **Master's Graduate in Safety Engineering (LM-26)**. I bridge the analytical rigor of **Industrial Risk Assessment (HSE)** with **Cybersecurity** and **Technical Operations**. My approach focuses on solving complex problems through automation, technical coordination, and risk-based logic.
+I work across safety engineering, technical operations, and software projects. My background in industrial risk assessment and HSE informs a methodical approach to security, systems thinking, and technical documentation. I enjoy building practical, well-documented projects and learning through controlled experiments.
 
----
+## Focus areas
 
-## 🛠️ Technical Expertise & Operations
-* **Industrial Safety & Ops**: Expert in **ISO 45001/9001** standards, technical audits, and infrastructure protection.
-* **Cybersecurity**: Focused on **Vulnerability Analysis**, threat detection, and network security.
-* **Technical Pipeline**: Proven experience in managing complex production pipelines and technical documentation (GDD/Technical Specs) using professional version control (**Git**).
+- **Safety & operations:** Industrial risk assessment, HSE, ISO 45001/9001, technical audits, and infrastructure protection.
+- **Cybersecurity learning:** Vulnerability analysis, network security, defensive practices, and authorized lab environments.
+- **Systems design:** Turn-based mechanics, technical specifications, and multidisciplinary game-development workflows.
+- **Technical tools:** Python, C#, C/C++, Bash, Linux, Docker, Git, and GitHub.
 
-## 💻 Tech Stack
-* **Languages**: Python (Automation), C#, C/C++, Bash.
-* **Security & Ops**: Linux (Kali, Parrot), Docker, Networking, Risk Assessment Tools.
-* **Project Management**: Trello, Miro, Git/GitHub, MS Office (Advanced).
+## Featured projects
 
----
+### [CybersecurityLAB](https://github.com/jollyroger001/CybersecurityLAB)
+Educational cybersecurity labs, scripts, and documentation for controlled, authorized environments. Includes exercises across networking, vulnerability analysis, fuzzing, and security tooling.
 
-## 📁 Featured Projects
+### [RuneMasters](https://github.com/jollyroger001/RuneMasters)
+A Unity turn-based hex-grid strategy game. My contributions focus on game systems, technical documentation, and collaborative production workflows.
 
-### 🔐 [CybersecurityLAB](https://github.com/jollyroger001/CybersecurityLAB)
-* **Focus:** Comprehensive lab collection including Malware Analysis and Penetration Testing.
-* **Tech:** Python, Kali Linux, Docker.
+## How I work
 
-### ⚙️ [RuneMasters - Technical Systems Design](https://github.com/jollyroger001/RuneMasters)
-* **Role:** Lead Game Designer / Systems Architect.
-* **Contribution:** Design of complex interactive systems and professional technical documentation within a multidisciplinary pipeline.
+I value clear documentation, responsible experimentation, risk-aware problem solving, and collaboration across technical and creative disciplines. Security exercises are intended for isolated environments and systems where testing is explicitly authorized.
 
----
+## Connect
 
-📫 **Let's Connect:** [LinkedIn](https://www.linkedin.com/in/alessandro-paparo-b599791b9)
+[LinkedIn](https://www.linkedin.com/in/alessandro-paparo-b599791b9)
