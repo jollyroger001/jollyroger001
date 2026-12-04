@@ -11,8 +11,8 @@ I focus on reducing complexity in workflows, data, and interactive systems—com
 - **STEM & CLIL Communication:** Strong analytical and pedagogical grounding (CLIL methodology in English, 1500h / 60 CFU) to explain complex concepts clearly.
 
 ## Public Repositories & Experiments
-- **[CybersecurityLAB](link-alla-repo):** Curated and organized labs, notes, and security exercises in controlled environments for vulnerability analysis, networking, and tooling.
-- **[RuneMasters](link-alla-repo):** Turn-based hex-grid strategy prototype built in Unity/C#, focused on systems structure, documentation, and collaborative workflows.
+- **[CybersecurityLAB](https://github.com/jollyroger001/CybersecurityLAB):** Curated and organized labs, notes, and security exercises in controlled environments for vulnerability analysis, networking, and tooling.
+- **[RuneMasters](https://github.com/jollyroger001/RuneMasters):** Turn-based hex-grid strategy prototype built in Unity/C#, focused on systems structure, documentation, and collaborative workflows.
 
 *(Additional automation and product/system prototypes are currently in development in private repositories before public release.)*
 
