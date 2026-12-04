@@ -13,6 +13,7 @@ I focus on reducing complexity in workflows, data, and interactive systems—com
 ## Public Repositories & Experiments
 - **[CybersecurityLAB](https://github.com/jollyroger001/CybersecurityLAB):** Curated and organized labs, notes, and security exercises in controlled environments for vulnerability analysis, networking, and tooling.
 - **[RuneMasters](https://github.com/jollyroger001/RuneMasters):** Turn-based hex-grid strategy prototype built in Unity/C#, focused on systems structure, documentation, and collaborative workflows.
+- **[Neural Vault](https://github.com/jollyroger001/neural-vault):** Intelligent Document Management System (IDMS) built with Softr, Airtable, and LLM extraction to convert static documents into structured, searchable data.
 
 *(Additional automation and product/system prototypes are currently in development in private repositories before public release.)*
 
